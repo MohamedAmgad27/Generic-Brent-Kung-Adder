@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sat Feb 21 18:51:27 2026
+# Process ID         : 19464
+# Current directory  : E:/HARDWARE ENG/IEEE comp arithmetic/Task 2/Brent_Kung_Adder/Brent_Kung_Adder.runs/synth_1
+# Command line       : vivado.exe -log brent_kung_adder_generic.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source brent_kung_adder_generic.tcl
+# Log file           : E:/HARDWARE ENG/IEEE comp arithmetic/Task 2/Brent_Kung_Adder/Brent_Kung_Adder.runs/synth_1/brent_kung_adder_generic.vds
+# Journal file       : E:/HARDWARE ENG/IEEE comp arithmetic/Task 2/Brent_Kung_Adder/Brent_Kung_Adder.runs/synth_1\vivado.jou
+# Running On         : Megz
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 9 7940HS w/ Radeon 780M Graphics     
+# CPU Frequency      : 3992 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16342 MB
+# Swap memory        : 20401 MB
+# Total Virtual      : 36743 MB
+# Available Virtual  : 6887 MB
+#-----------------------------------------------------------
+source brent_kung_adder_generic.tcl -notrace

@@ -1,0 +1,10 @@
+Time resolution is 1 ps
+========================================
+Starting Brent-Kung Adder Tests (N = 64)
+========================================
+Running Directed Edge Cases...
+Running 1000 Randomized Tests...
+========================================
+SUCCESS: All tests passed!
+========================================
+$finish called at time : 10150 ns : File "E:/HARDWARE ENG/IEEE comp arithmetic/Task 2/Brent_Kung_Adder/Brent_Kung_Adder.srcs/sim_1/new/brent_kung_adder_generic_tb.v" Line 88

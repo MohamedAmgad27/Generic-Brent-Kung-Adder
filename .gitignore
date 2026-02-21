@@ -1,0 +1,23 @@
+# --- Vivado Project Infrastructure ---
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# --- Temporary Tool Files ---
+*.log
+*.jou
+*.str
+vivado_*.backup.*
+vivado_*.str
+.Xil/
+dfx_runtime.txt
+
+# --- Compilation Artifacts ---
+ *.bit
+ *.bin
+ 
+# --- OS/System Files ---
+Thumbs.db
+.DS_Store

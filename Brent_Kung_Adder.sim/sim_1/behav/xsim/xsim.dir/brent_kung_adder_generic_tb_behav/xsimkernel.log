@@ -1,0 +1,7 @@
+Running: xsim.dir/brent_kung_adder_generic_tb_behav/xsimk.exe -simmode gui -wdb brent_kung_adder_generic_tb_behav.wdb -simrunnum 0 -socket 62539
+Design successfully loaded
+Design Loading Memory Usage: 11792 KB (Peak: 11792 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 13116 KB (Peak: 13116 KB)
+Simulation CPU Usage: 155 ms
